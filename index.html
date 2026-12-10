@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#183c32">
+    <meta name="description" content="A slower kind of café. Discover thoughtfully brewed coffee, seasonal plates, and little moments at BREW & BLOOM.">
+    <title>BREW &amp; BLOOM — Coffee, in good company</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Brew and Bloom home">
+        <span class="wordmark-icon" aria-hidden="true">B<span>&amp;</span>B</span>
+        <span class="wordmark-name">BREW <i>&amp;</i> BLOOM</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Open navigation</span>
+        <span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#menu">Our menu</a>
+        <a href="#story">Our story</a>
+        <a href="#notes">Kind words</a>
+        <a href="#visit">Find us</a>
+        <a class="nav-cta" href="https://wa.me/?text=Hi%20BREW%20%26%20BLOOM%2C%20I%27d%20love%20to%20know%20more." target="_blank" rel="noreferrer">Say hello <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE PAUSE, WELL MADE</p>
+          <h1 id="hero-title">Good things<br>take <em>their time.</em></h1>
+          <p class="hero-intro">Thoughtfully sourced coffee, honest seasonal plates, and a softer place to land in the middle of it all.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#menu">Explore the menu <span aria-hidden="true">↗</span></a>
+            <a class="text-link hero-hours" href="#visit"><span class="open-dot"></span> Open today · 8 am – 8 pm</a>
+          </div>
+          <div class="hero-bottom-note"><span>01 / 03</span><span class="note-rule"></span><span>MADE SLOW. ENJOYED OFTEN.</span></div>
+        </div>
+        <div class="hero-image" role="img" aria-label="Freshly brewed coffee in warm morning light">
+          <div class="image-stamp"><span>EST.</span><strong>2024</strong><span>GOODNESS<br>BREWED DAILY</span></div>
+          <div class="hero-caption"><span>01</span> Your table is waiting</div>
+        </div>
+        <div class="hero-side-label" aria-hidden="true">COFFEE · KITCHEN · SLOW MOMENTS</div>
+      </section>
+
+      <section class="intro-strip" aria-label="Our approach">
+        <p>Rooted in good ingredients.</p>
+        <span class="strip-flower" aria-hidden="true">✳</span>
+        <p>Made for unhurried moments.</p>
+        <span class="strip-flower" aria-hidden="true">✳</span>
+        <p>Always room for one more.</p>
+      </section>
+
+      <section class="menu-section section-pad" id="menu" aria-labelledby="menu-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> GOOD FROM THE FIRST SIP</p>
+            <h2 id="menu-title">A menu with<br><em>something to linger over.</em></h2>
+          </div>
+          <p class="section-description">A few familiar favourites, a few lovely surprises. Everything is made with care, served fresh, and best enjoyed at your own pace.</p>
+        </div>
+        <div class="menu-toolbar">
+          <div class="menu-tabs" role="group" aria-label="Filter menu">
+            <button class="menu-tab is-active" type="button" data-filter="all" aria-pressed="true">All favourites</button>
+            <button class="menu-tab" type="button" data-filter="coffee" aria-pressed="false">Coffee &amp; tea</button>
+            <button class="menu-tab" type="button" data-filter="plates" aria-pressed="false">From the kitchen</button>
+            <button class="menu-tab" type="button" data-filter="sweet" aria-pressed="false">Something sweet</button>
+          </div>
+          <span class="menu-note">A little seasonal, always lovely <span aria-hidden="true">✳</span></span>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card" data-category="coffee">
+            <div class="menu-photo photo-latte" role="img" aria-label="Velvety latte with delicate latte art"></div>
+            <div class="menu-card-copy"><div><h3>House flat white</h3><p>Double espresso, silky steamed milk</p></div><span class="price">₹220</span></div>
+            <span class="menu-tag">A daily ritual</span>
+          </article>
+          <article class="menu-card" data-category="plates">
+            <div class="menu-photo photo-toast" role="img" aria-label="Avocado toast with fresh greens on sourdough"></div>
+            <div class="menu-card-copy"><div><h3>Garden toast</h3><p>Sourdough, smashed avocado, herbs</p></div><span class="price">₹360</span></div>
+            <span class="menu-tag">Fresh from the kitchen</span>
+          </article>
+          <article class="menu-card" data-category="sweet">
+            <div class="menu-photo photo-pastry" role="img" aria-label="Golden, flaky pastry fresh from the oven"></div>
+            <div class="menu-card-copy"><div><h3>Butter croissant</h3><p>Flaky layers, baked fresh each morning</p></div><span class="price">₹190</span></div>
+            <span class="menu-tag">Oven-fresh</span>
+          </article>
+          <article class="menu-card" data-category="coffee">
+            <div class="menu-photo photo-matcha" role="img" aria-label="Iced matcha drink in a clear glass"></div>
+            <div class="menu-card-copy"><div><h3>Iced garden matcha</h3><p>Stone-ground matcha, oat milk, a little honey</p></div><span class="price">₹290</span></div>
+            <span class="menu-tag">A green pick-me-up</span>
+          </article>
+          <article class="menu-card" data-category="plates">
+            <div class="menu-photo photo-bowl" role="img" aria-label="Colourful seasonal grain bowl with fresh vegetables"></div>
+            <div class="menu-card-copy"><div><h3>Harvest grain bowl</h3><p>Warm grains, roasted vegetables, tahini</p></div><span class="price">₹420</span></div>
+            <span class="menu-tag">A feel-good favourite</span>
+          </article>
+          <article class="menu-card" data-category="sweet">
+            <div class="menu-photo photo-cake" role="img" aria-label="A slice of rich chocolate cake"></div>
+            <div class="menu-card-copy"><div><h3>Little chocolate cake</h3><p>Dark chocolate, soft crumb, just enough</p></div><span class="price">₹260</span></div>
+            <span class="menu-tag">Save room for this</span>
+          </article>
+        </div>
+        <p class="menu-disclaimer">Prices in INR. Our menu follows the seasons; please ask us about today’s specials and dietary options.</p>
+      </section>
+
+      <section class="story-section" id="story" aria-labelledby="story-title">
+        <div class="story-image" role="img" aria-label="A calm café table with fresh coffee and a plant"></div>
+        <div class="story-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> THE SPACE BETWEEN THINGS</p>
+          <h2 id="story-title">A neighbourhood<br>kind of <em>feeling.</em></h2>
+          <p>We believe the best days have room to breathe. BREW &amp; BLOOM is a little corner for the long catch-ups, the quiet mornings, and the “just one more coffee” afternoons.</p>
+          <p>Good ingredients matter. So does knowing where they come from, making things by hand, and welcoming everyone like they already belong.</p>
+          <a class="text-link dark-link" href="#visit">Come find your corner <span aria-hidden="true">↗</span></a>
+          <div class="story-signoff"><span class="signoff-flower" aria-hidden="true">✳</span><span>GOOD COFFEE. GOOD COMPANY. NO RUSH.</span></div>
+        </div>
+      </section>
+
+      <section class="quote-section" id="notes" aria-labelledby="quote-title">
+        <p class="eyebrow"><span class="eyebrow-line"></span> LITTLE NOTES LEFT BEHIND</p>
+        <h2 id="quote-title">“The kind of place that makes<br>an ordinary Tuesday <em>feel special.”</em></h2>
+        <div class="quote-footer"><span class="quote-stars" aria-label="5 out of 5 stars">★★★★★</span><span class="quote-rule"></span><span>GUEST NOTE · VISITED RECENTLY</span></div>
+        <div class="quote-decoration" aria-hidden="true">“</div>
+      </section>
+
+      <section class="visit-section section-pad" id="visit" aria-labelledby="visit-title">
+        <div class="visit-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> YOUR NEXT GOOD MOMENT</p>
+          <h2 id="visit-title">Come on in.<br><em>Stay a little.</em></h2>
+          <p>Find us in the neighbourhood. There’s always a fresh pot on and a seat waiting.</p>
+          <div class="visit-details">
+            <div><span class="detail-label">FIND OUR LITTLE CORNER</span><p>First lancer, Hyderabad<br>Telangana, India</p></div>
+            <div><span class="detail-label">WHEN THE DOORS ARE OPEN</span><p>Every day<br>8:00 am – 8:00 pm</p></div>
+          </div>
+          <div class="visit-actions">
+            <a class="button button-green" href="https://www.google.com/maps/search/?api=1&amp;query=First%20Lancer%2C%20Hyderabad%2C%20India" target="_blank" rel="noreferrer">Get directions <span aria-hidden="true">↗</span></a>
+            <a class="whatsapp-link" href="https://wa.me/?text=Hi%20BREW%20%26%20BLOOM%2C%20I%27m%20planning%20a%20visit." target="_blank" rel="noreferrer"><span class="whatsapp-icon" aria-hidden="true">◉</span> Message us on WhatsApp</a>
+          </div>
+        </div>
+        <div class="visit-image" role="img" aria-label="A welcoming café interior with warm natural light">
+          <div class="visit-image-label"><span>COME AS YOU ARE</span><span>✳</span></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="#home" aria-label="Brew and Bloom home">
+        <span class="wordmark-icon" aria-hidden="true">B<span>&amp;</span>B</span>
+        <span class="wordmark-name">BREW <i>&amp;</i> BLOOM</span>
+      </a>
+      <p>Made slowly, with a little sunshine. <span aria-hidden="true">✳</span></p>
+      <div class="footer-meta"><span>© <span id="current-year">2026</span> BREW &amp; BLOOM</span><a href="#home">BACK TO THE TOP ↑</a></div>
+      <br><br>
+      <p class="footer-credits">This is just a concept and not at all a real cafe.
+        Website made for demonstration of skills.</p>
+    </footer>
+  </body>
+</html>
